@@ -196,3 +196,4 @@ Check out https://appsforapplevision.com/ for a growing list of VisionOS apps.
 | [TimerUp](https://apps.apple.com/us/app/timerup-multi-step-timer/id6449905683) |  |  |
 | [Navi](https://apps.apple.com/us/app/navi-subtitles-translation/id1573261774?platform=appleVisionPro) |  |  |
 | [Floating Clock](https://sindresorhus.com/floating-clock) |  |  |
+| [Remio Remote Desktop](https://apps.apple.com/app/id6759306575?platform=vision) | Free remote desktop for a Mac, Windows PC or Linux computer, no ads. Your computer in a window - drag a corner to resize and the computer's screen resizes to match. Or one pinch puts every open display around you. | Remote Desktop, Productivity, Utilities |
