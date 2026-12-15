@@ -52,6 +52,7 @@ Collection of apps, developer resources, communities, and articles related to th
 - [Wordle VisionOS Game](https://github.com/qaze/vision_wordle/)
 - [Apple Vision Pro UI kit](https://github.com/jetstyle/Apple-Vision-Pro-UI-Kit)
 - [I/O](https://github.com/comdigis-community/IO)
+- [Create: 3D painting app](https://github.com/100visionapps/create-visionos) - Full source of a 3D painting app in Swift and Metal, rendering through CompositorServices
 
 # Requested Platforms
 - [Dart](https://github.com/dart-lang/native/issues/961)
@@ -72,6 +73,7 @@ Collection of apps, developer resources, communities, and articles related to th
 - [Halodepth - 2D to Spatial Video](https://halodepth.com/)
 - [Quaternions Explanation](https://eater.net/quaternions)
 - [AR VR Jobs](https://www.arvrjobs.dev) - A job board dedicated to augmented reality and virtual reality positions.
+- [Vision Pro App Census](https://github.com/100visionapps/vision-pro-app-guides/tree/main/census) - Dated CSV of the apps sold only for Apple Vision Pro on the US App Store, with method notes (CC BY 4.0)
 - 3D Models
   - [Apple's USDZ Sample Gallery](https://developer.apple.com/augmented-reality/quick-look/)
   - [Sketchfab](https://sketchfab.com/)
