@@ -110,6 +110,7 @@ Collection of apps, developer resources, communities, and articles related to th
 - [VisionOS Dev Community](https://twitter.com/i/communities/1676670381879447564)
 - [VisionOS Community](https://twitter.com/i/communities/1670560952134303746)
 - [Apple Vision Pro Club](https://locals.org/apple-vision-pro-club-ugdq)
+- [visionOS.fan](https://visionos.fan/) - Weekly Apple Vision Pro & visionOS newsletter (1,200+ subscribers) covering updates, apps, open-source tools, and free community submissions.
 
 # Apps
 
